@@ -1,8 +1,5 @@
-"# nest-js-03-Maria-Mercedes-Agudelo" 
-# Mi Proyecto Backend
+﻿# Mi Proyecto Backend
 
-**Descripción:** práctica de backend con Node.js  
-**Autor:** Maria Mercedes Agudelo — mmgallegom@gmail.com@gmail.com
+Práctica de backend con Node.js
 
-
-
+Autor: Maria Mercedes Agudelo - mmgallegom@gmail.com (edición en feature/conflict)
